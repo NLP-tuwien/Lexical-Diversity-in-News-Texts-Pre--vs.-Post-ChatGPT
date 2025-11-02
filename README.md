@@ -43,7 +43,7 @@ These datasets enable cross-linguistic and temporal comparisons.
 
 ---
 
-## ⚙️ Methodology
+## Methodology
 
 1. **Preprocessing**
 
@@ -131,5 +131,6 @@ These preprocessing choices were documented because they directly influence the 
 * Covington, M. A., & McFall, J. D. (2010). *Cutting the Gordian knot: The moving-average type-token ratio (MATTR).*
 * Leipzig Corpora Collection: [https://corpora.uni-leipzig.de/](https://corpora.uni-leipzig.de/)
 * *lexicalrichness* Python package: [https://pypi.org/project/lexicalrichness/](https://pypi.org/project/lexicalrichness/)
+
 
 
