@@ -95,6 +95,24 @@ In addition to the baseline and quantitative/qualitative analyses, this project 
 * `pandas`, `numpy` – for data handling
 * `matplotlib`, `seaborn` – for visualization
 * `scikit-learn` or `PyTorch` – for classification tasks
+  
+---
+
+## Preprocessing Decisions
+
+During preprocessing, several important decisions were made that could affect the analysis:
+
+* Stopwords selection: Removing stopwords of the sentence can vary its meaning, particularly in short sentences, altering the structure and lexical diversity. Therefore, our data was preprocessed considering this idea, with both cases of includign stop words in the process and not, in order to ensure good analysis. 
+
+* Sentence filtering: Sentences shorter than 4 words were discarded to avoid noise from fragments or incomplete news headlines.
+
+* Normalization choices: URLs, emails, numbers, punctuation, and non-alphabetic characters were removed; text was lowercased.
+
+* Lemmatization: Performed using Stanza to reduce inflectional variation and better capture unique vocabulary.
+
+* Chunked processing: For very large datasets, preprocessing was done in chunks to avoid GPU memory overflow and allow resumption after interruptions.
+
+These preprocessing choices were documented because they directly influence the measures of lexical diversity, and slight changes in stopword selection or sentence filtering can change results on analysis.
 
 ---
 
@@ -113,4 +131,5 @@ In addition to the baseline and quantitative/qualitative analyses, this project 
 * Covington, M. A., & McFall, J. D. (2010). *Cutting the Gordian knot: The moving-average type-token ratio (MATTR).*
 * Leipzig Corpora Collection: [https://corpora.uni-leipzig.de/](https://corpora.uni-leipzig.de/)
 * *lexicalrichness* Python package: [https://pypi.org/project/lexicalrichness/](https://pypi.org/project/lexicalrichness/)
+
 
