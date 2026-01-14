@@ -1,3 +1,37 @@
+# ----------------------------
+# general
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# python / notebooks
+# ----------------------------
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ----------------------------
+# data / outputs (si quieres ignorar data global, deja esto)
+# si NO quieres ignorar toda data, borra estas 2 lineas
+# ----------------------------
 **/data
-/slides
+**/logs
+**/figures
 **/bertin_results
+
+# ----------------------------
+# transformers / deep learning (pesado)
+# ----------------------------
+**/checkpoint-*/
+**/*.pt
+**/*.pth
+**/*.ckpt
+**/*.safetensors
+**/optimizer.pt
+**/trainer_state.json
+**/training_args.bin
+
+# carpetas concretas de tu repo
+spanish_ML_preprocessing/model/
+spanish_ML_preprocessing/dl_distilbert_prepost/
