@@ -10,7 +10,7 @@
 
 ## Overview
 
-This project investigates how **lexical diversity** in news texts has evolved over time, focusing on the potential influence of large language models such as ChatGPT. Specifically, we compare news articles written **before November 2022 (pre-ChatGPT)** and **after (post-ChatGPT)** to determine whether measurable changes in vocabulary richness, stylistic variety, or word usage have occurred since the emergence of AI-assisted text generation.
+This project investigates how **lexical diversity** in news texts has evolved over time, focusing on the potential influence of large language models such as ChatGPT. Specifically, we compare news articles written **before November 2022 (pre-ChatGPT)** and **after (post-ChatGPT)** to determine whether measurable changes in vocabulary richness, stylistic variety, or word usage have occurred since the emergence of AI-assisted text generation
 
 The goal is to identify whether there is a **quantifiable linguistic shift** in modern journalism that could be associated with AI-influenced writing patterns.
 
@@ -131,6 +131,7 @@ These preprocessing choices were documented because they directly influence the 
 * Covington, M. A., & McFall, J. D. (2010). *Cutting the Gordian knot: The moving-average type-token ratio (MATTR).*
 * Leipzig Corpora Collection: [https://corpora.uni-leipzig.de/](https://corpora.uni-leipzig.de/)
 * *lexicalrichness* Python package: [https://pypi.org/project/lexicalrichness/](https://pypi.org/project/lexicalrichness/)
+
 
 
 
